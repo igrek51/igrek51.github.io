@@ -13,12 +13,13 @@ hide:
     [![Github Pages](https://img.shields.io/badge/docs-github.io-blue)](https://igrek51.github.io/wat)
     [![PyPI](https://img.shields.io/pypi/v/wat)](https://pypi.org/project/wat)
 
-- [:material-music-note: Songbook](https://github.com/igrek51/android-songbook)  
-  Songs lyrics viewer for Android with chords toolkit for musicians, guitarists and pianists  
-  ![](https://img.shields.io/badge/-Kotlin-orange)
+- [:material-music-note: Songbook](https://github.com/igrek51/songbook)  
+  Song lyrics viewer with chords toolkit for musicians, guitarists and pianists  
+  ![](https://img.shields.io/badge/-Flutter-5ED3F3)
   ![](https://img.shields.io/badge/-Android-brightgreen)
-  [![GitHub version (latest SemVer)](https://img.shields.io/github/v/tag/igrek51/android-songbook?label=github&sort=semver)](https://github.com/igrek51/android-songbook)
-  [![Github Pages](https://img.shields.io/badge/docs-github.io-blue)](https://igrek51.github.io/android-songbook)
+  [![Web App](https://img.shields.io/badge/Web%20App-songbook.igrek.dev-blue)](https://songbook.igrek.dev/)
+  [![GitHub version (latest SemVer)](https://img.shields.io/github/v/tag/igrek51/songbook?label=github&sort=semver)](https://github.com/igrek51/songbook)
+  [![Github Pages](https://img.shields.io/badge/docs-github.io-blue)](https://igrek51.github.io/songbook)
   [![Google Play](https://img.shields.io/badge/Google%20Play-igrek.songbook-blue)](https://play.google.com/store/apps/details?id=igrek.songbook)
 
 - [:material-eraser: Regex-rename](https://github.com/igrek51/regex-rename)  
